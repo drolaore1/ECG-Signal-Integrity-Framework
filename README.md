@@ -287,33 +287,43 @@ They do not establish full end-to-end latency or deployment readiness on resourc
 
 ```text
 ECG-Signal-Integrity-Framework/
-|
-|-- README.md
-|-- ecg_integrity_framework.py
-|-- requirements.txt
-|-- LICENSE
-|-- .gitignore
-|
-|-- results/
-|   |-- README.md
-|   |-- combined_metrics.csv
-|   |-- confidence_intervals.csv
-|   |-- statistical_comparisons.csv
-|   |-- corruption_severity.csv
-|   |-- recording_fpr.csv
-|   |-- computational_benchmark.csv
-|   |-- dataset_independence_report.csv
-|   |-- verification_summary.json
-|   |-- patient_mapping_MIT_BIH.csv
-|   |-- patient_mapping_PTB.csv
-|   |-- patient_mapping_INCART.csv
-|   |-- protocol.json
-|
-|-- figures/
-|
-|-- docs/
-|   |-- DATASETS.md
-|   |-- REPRODUCIBILITY.md
+│
+├── README.md
+├── ecg_integrity_framework.py
+├── requirements.txt
+├── LICENSE
+├── .gitignore
+│
+├── results/
+│   ├── README.md
+│   ├── combined_metrics.csv
+│   ├── confidence_intervals.csv
+│   ├── statistical_comparisons.csv
+│   ├── corruption_severity.csv
+│   ├── recording_fpr.csv
+│   ├── computational_benchmark.csv
+│   ├── metric_verification_report.csv
+│   ├── dataset_independence_report.csv
+│   ├── verification_summary.json
+│   ├── patient_mapping_MIT_BIH.csv
+│   ├── patient_mapping_PTB.csv
+│   ├── patient_mapping_INCART.csv
+│   └── protocol.json
+│
+├── figures/
+│   ├── README.md
+│   │
+│   ├── png/
+│   │   ├── README.md
+│   │   └── *.png
+│   │
+│   └── pdf/
+│       ├── README.md
+│       └── *.pdf
+│
+└── docs/
+    ├── DATASETS.md
+    └── REPRODUCIBILITY.md
 ```
 
 The exact contents of the results and figures directories depend on the files included in the release.
