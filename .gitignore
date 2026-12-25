@@ -1,0 +1,33 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.log
+
+# Raw ECG datasets
+mitdb/
+ptbdb/
+incartdb/
+*.dat
+*.hea
+*.atr
+
+# Generated local results
+ECG_INTEGRITY_FINAL_RESULTS/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
