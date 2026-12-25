@@ -1,0 +1,4 @@
+Database,GroupingUnit,TrainingGroups,CalibrationGroups,TestingGroups,TrainingWindows,CalibrationWindows,TestingWindows,TrainCalibrationOverlap,TrainTestOverlap,CalibrationTestOverlap,TotalOverlap,RecordingOverlap,GroupDisjoint,PatientIndependenceVerified,VerificationNote
+MIT_BIH,source_supported_subject_group,27,9,9,2800,900,900,0,0,0,0,0,True,True,Source-derived identities matched; no cross-partition patient/recording overlap
+PTB,patient_folder,174,58,58,6747,2314,2810,0,0,0,0,0,True,True,Source-derived identities matched; no cross-partition patient/recording overlap
+INCART,official_patient_id,19,6,7,4400,1400,1700,0,0,0,0,0,True,True,Source-derived identities matched; no cross-partition patient/recording overlap

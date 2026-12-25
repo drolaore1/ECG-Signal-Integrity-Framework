@@ -1,0 +1,7 @@
+{
+  "metric_verification_passed": true,
+  "group_independence_passed": true,
+  "patient_independence_verified": true,
+  "evaluation_configurations": 5,
+  "model_evaluation_rows": 20
+}

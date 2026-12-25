@@ -1,0 +1,109 @@
+{
+  "title": "Beyond ECG Classification: A Cybersecurity-Oriented Framework for ECG Signal Integrity Monitoring Using Lightweight Machine Learning",
+  "random_seed": 42,
+  "target_sampling_frequency": 250,
+  "window_seconds": 5,
+  "max_windows_per_record": 100,
+  "features": [
+    "mean",
+    "standard_deviation",
+    "range",
+    "total_variation",
+    "skewness",
+    "kurtosis",
+    "energy",
+    "rms",
+    "median",
+    "iqr"
+  ],
+  "models": [
+    "OCSVM",
+    "IsolationForest",
+    "LOF",
+    "Autoencoder"
+  ],
+  "datasets": [
+    "MIT_BIH",
+    "PTB",
+    "INCART"
+  ],
+  "corruptions": {
+    "noise": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "distortion": [
+      1.2,
+      1.5,
+      2.0
+    ],
+    "drift": [
+      0.2,
+      0.5,
+      1.0
+    ]
+  },
+  "nominal_calibration_fpr": 0.05,
+  "bootstrap_iterations": 1500,
+  "bootstrap_batch": 100,
+  "inference_repeats": 30,
+  "metric_tolerance": 1e-06,
+  "training": "Clean observations only",
+  "splitting": "Source-identity group-disjoint 60/20/20 with patient overlap audit",
+  "external_transfer": "Frozen MIT-BIH scaler, models, and calibration thresholds",
+  "corruption_application": "After filtering, normalization, and resampling",
+  "evaluation_prevalence": "One clean and nine corrupted observations per original window",
+  "lead_selection": {
+    "MIT_BIH": "MLII",
+    "PTB": "II",
+    "INCART": "II"
+  },
+  "inventory_summary": {
+    "MIT_BIH": {
+      "included_recordings": 46,
+      "excluded_recordings": 2,
+      "groups": 45,
+      "windows": 4600
+    },
+    "PTB": {
+      "included_recordings": 549,
+      "excluded_recordings": 0,
+      "groups": 290,
+      "windows": 11871
+    },
+    "INCART": {
+      "included_recordings": 75,
+      "excluded_recordings": 0,
+      "groups": 32,
+      "windows": 7500
+    }
+  },
+  "hardware": {
+    "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpu_count": 16,
+    "physical_cpu_count": 12,
+    "total_ram_gb": 31.67485809326172,
+    "operating_system": "Windows-11-10.0.26300-SP0",
+    "python_version": "3.14.2"
+  },
+  "software": {
+    "numpy": "2.4.0",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit_learn": "1.8.0",
+    "wfdb": "4.3.0",
+    "psutil": "7.2.0"
+  },
+  "limitations": [
+    "Controlled signal corruption only",
+    "No malicious attack attribution",
+    "No live IoMT deployment",
+    "Source identities checked; no independent external identity registry audit",
+    "INCART grouping uses source recording-to-patient mapping",
+    "MLII and II are not identical leads",
+    "Artificial evaluation prevalence is 90%",
+    "Process RSS sampling is not exact peak memory",
+    "Inference benchmark is not device deployment"
+  ]
+}
