@@ -344,6 +344,7 @@ The exact contents of the results and figures directories depend on the files in
 - Seaborn
 - tqdm
 - psutil
+- statsmodels
 
 Install dependencies using:
 
