@@ -1,3 +1,5 @@
+# ECG Signal Integrity Framework dependencies
+# Match exact tested versions in results/protocol.json when reproducing results.
 numpy
 pandas
 scipy
